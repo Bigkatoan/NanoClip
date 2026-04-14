@@ -1,5 +1,7 @@
 # NanoClip — Hướng Dẫn Sử Dụng Model
 
+> Download model: https://drive.google.com/file/d/1VDHQ9VnFkOUvksgrfhJk926YzKbrmMVP/view?usp=sharing
+
 > **NanoClip** là một mô hình CLIP thu gọn (~14.84M tham số), được train trên tập CC12M để học **biểu diễn chung (joint embedding)** giữa ảnh và văn bản.  
 > Checkpoint hiện tại: **`checkpoint_epoch019.pt`** (epoch 19/30).
 
